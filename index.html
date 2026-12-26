@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>seumore — Rob Run God</title>
-  <meta name="description" content="seumore — Rob Run God. Личная страница.">
+  <title>seumore — Rob Run Player</title>
+  <meta name="description" content="seumore — Rob Run Player. Личная страница.">
   <meta name="theme-color" content="#070a12">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="seumore — Rob Run God">
+  <meta property="og:title" content="seumore — Rob Run Player">
   <meta property="og:description" content="Личная страница seumore.">
   <meta property="og:image" content="rob-run-icon.png">
 
@@ -727,12 +727,13 @@
     }
 
     .nav-panel {
-      /* Меню 3× от исходного размера (исходная ширина 330px → 990px).
-         --nav-fs — базовый размер шрифта панели: 3rem на просторных экранах,
-         а на узких/невысоких (телефоны, планшеты, низкие окна) он плавно уменьшается,
+      /* Меню 1.5× от исходного размера на ПК (исходная ширина 330px → 495px):
+         3× (прежний размер) уменьшены в 2 раза. Мобильная версия — см. медиа-запрос ниже (1rem = исходный размер).
+         --nav-fs — базовый размер шрифта панели: 1.5rem на просторных экранах,
+         а на узких/невысоких (планшеты, низкие окна) он плавно уменьшается,
          чтобы панель целиком помещалась на экране. --u — «пиксель» исходного макета в этом масштабе. */
-      --nav-fs: min(3rem, calc((100vw - 2 * var(--menu-edge)) / 20.625), calc((100vh - var(--menu-top) - 14px) / 15.5));
-      --nav-fs: min(3rem, calc((100vw - 2 * var(--menu-edge)) / 20.625), calc((100dvh - var(--menu-top) - 14px) / 15.5));
+      --nav-fs: min(1.5rem, calc((100vw - 2 * var(--menu-edge)) / 20.625), calc((100vh - var(--menu-top) - 14px) / 15.5));
+      --nav-fs: min(1.5rem, calc((100vw - 2 * var(--menu-edge)) / 20.625), calc((100dvh - var(--menu-top) - 14px) / 15.5));
       --u: calc(var(--nav-fs) / 16);
       position: absolute;
       top: var(--menu-top);
@@ -1200,7 +1201,7 @@
           <h1 class="name">seumore</h1>
           <img class="cat cat--right" src="cat-white.gif" alt="" aria-hidden="true" draggable="false">
         </div>
-        <p class="tagline"><span class="dot" aria-hidden="true"></span><b>Rob Run God</b></p>
+        <p class="tagline"><span class="dot" aria-hidden="true"></span><b>Rob Run Player</b></p>
       </div>
     </main>
 
@@ -1239,7 +1240,7 @@
       <a class="nav-link" href="admin.html" data-nav="admin">
         <span class="num">03</span><span>Админ-панель</span><span class="arrow" aria-hidden="true">→</span>
       </a>
-      <div class="nav-panel__foot"><span>seumore</span><span>Rob Run God</span></div>
+      <div class="nav-panel__foot"><span>seumore</span><span>Rob Run Player</span></div>
     </nav>
   </div>
 
